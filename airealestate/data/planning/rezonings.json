@@ -3,7 +3,7 @@
   "features": [
     {
       "type": "Feature",
-      "id": 1848,
+      "id": 2027,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -76,8 +76,8 @@
         "created_date": 1789584327000,
         "last_edited_user": "100442",
         "last_edited_date": 1789584535000,
-        "GlobalID": "{97A3845D-51D2-4F68-888C-F670460890ED}",
-        "OBJECTID": 1848,
+        "GlobalID": "{9AF41479-766D-4E3B-924D-86616A7DA8BD}",
+        "OBJECTID": 2027,
         "Petition": "2026-067",
         "Petitioner": "Amerco Real Estate",
         "ExistZone": "TOD-CC",
@@ -114,7 +114,7 @@
     },
     {
       "type": "Feature",
-      "id": 1849,
+      "id": 2028,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -551,8 +551,8 @@
         "created_date": 1727129759000,
         "last_edited_user": "101250",
         "last_edited_date": 1782423357000,
-        "GlobalID": "{685236A4-FCDF-4453-95DA-06899D16A10E}",
-        "OBJECTID": 1849,
+        "GlobalID": "{03457DBC-3344-4E64-B51E-820837F0DD28}",
+        "OBJECTID": 2028,
         "Petition": "2024-109",
         "Petitioner": "Charlotte Planning, Design and Development ",
         "ExistZone": "N1-A",
@@ -589,7 +589,7 @@
     },
     {
       "type": "Feature",
-      "id": 1850,
+      "id": 2029,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -650,8 +650,8 @@
         "created_date": 1795117424000,
         "last_edited_user": "106585",
         "last_edited_date": 1795117937000,
-        "GlobalID": "{7A242FCA-CED2-496A-BF6A-49A195158C0B}",
-        "OBJECTID": 1850,
+        "GlobalID": "{54BBC740-41C1-46F5-AECA-B238CF4B72A9}",
+        "OBJECTID": 2029,
         "Petition": "2026-085",
         "Petitioner": "Savalex Homes LLC",
         "ExistZone": "N1-D",
@@ -688,7 +688,106 @@
     },
     {
       "type": "Feature",
-      "id": 1851,
+      "id": 2030,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.97059187855584,
+              35.15870124532275
+            ],
+            [
+              -80.97076865772013,
+              35.158681152059934
+            ],
+            [
+              -80.9707683714566,
+              35.158681422963305
+            ],
+            [
+              -80.97104868125284,
+              35.15864932144521
+            ],
+            [
+              -80.97142032559019,
+              35.158606759954495
+            ],
+            [
+              -80.97139625313211,
+              35.15837727789571
+            ],
+            [
+              -80.97136843023057,
+              35.158112057754394
+            ],
+            [
+              -80.9713591234771,
+              35.158023345252964
+            ],
+            [
+              -80.97051985277872,
+              35.15809041617846
+            ],
+            [
+              -80.9705299079567,
+              35.158175691534545
+            ],
+            [
+              -80.97052995801471,
+              35.158176118412996
+            ],
+            [
+              -80.97059187855584,
+              35.15870124532275
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "created_user": "106585",
+        "created_date": 1796849221000,
+        "last_edited_user": "106585",
+        "last_edited_date": 1796849611000,
+        "GlobalID": "{14DA59E9-BED7-4193-BADD-CDC5D6EC147F}",
+        "OBJECTID": 2030,
+        "Petition": "2026-088",
+        "Petitioner": "Jeff Mangas",
+        "ExistZone": "N1-A",
+        "ReqZone": "NC(CD)",
+        "Type": "CD",
+        "SPA": "no",
+        "Overlay": "none",
+        "INNOV": "NO",
+        "Acres": 0.88,
+        "PetAcres": 0.88,
+        "Water": "CMUD",
+        "Sewer": "CMUD",
+        "CityLimit": "YES",
+        "ZoningMap": "132",
+        "ODZ": null,
+        "CCW": "Wedge",
+        "ServiceArea": "District3",
+        "LuseStaff": null,
+        "UrbanDesign": null,
+        "RezoneStaff": null,
+        "Consistent": null,
+        "ProtestPet": null,
+        "Received": 1796706000000,
+        "Approved": null,
+        "Status": "Pen",
+        "Hyperlink": "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Rezoning/2026/2026-088 ",
+        "Corrective": null,
+        "Verified": null,
+        "Propluse": null,
+        "Split": null,
+        "SHAPE.STArea()": 54758.47104003906,
+        "SHAPE.STLength()": 938.7075654650532
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2031,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -773,8 +872,8 @@
         "created_date": 1771533838000,
         "last_edited_user": "101639",
         "last_edited_date": 1771534010000,
-        "GlobalID": "{ED95BE18-DF80-4891-A760-D4CFE97281D3}",
-        "OBJECTID": 1851,
+        "GlobalID": "{9B1B07A3-DB72-4B07-85E8-257BA4E55B0F}",
+        "OBJECTID": 2031,
         "Petition": "2026-012",
         "Petitioner": "The Charlotte-Mecklenburg Hospital Authority",
         "ExistZone": "TOD-UC",
@@ -811,7 +910,7 @@
     },
     {
       "type": "Feature",
-      "id": 1852,
+      "id": 2032,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -868,8 +967,8 @@
         "created_date": 1794875577000,
         "last_edited_user": "106585",
         "last_edited_date": 1795469362000,
-        "GlobalID": "{304D4C22-A843-4D7B-8D0A-8837C0299DB6}",
-        "OBJECTID": 1852,
+        "GlobalID": "{919EDEFF-29F5-4B47-BC43-0D05FD445796}",
+        "OBJECTID": 2032,
         "Petition": "2026-082",
         "Petitioner": "Circle K Stores Inc.",
         "ExistZone": "N1-A",
@@ -906,7 +1005,7 @@
     },
     {
       "type": "Feature",
-      "id": 1853,
+      "id": 2033,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -955,8 +1054,8 @@
         "created_date": 1786483704000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887604000,
-        "GlobalID": "{7CF6130C-4332-4D5E-92ED-CFB222398F9F}",
-        "OBJECTID": 1853,
+        "GlobalID": "{4DCED563-088E-49E8-A433-B34E1A0333A9}",
+        "OBJECTID": 2033,
         "Petition": "2026-052",
         "Petitioner": "Lasharee Rogers",
         "ExistZone": "N1-D",
@@ -993,7 +1092,7 @@
     },
     {
       "type": "Feature",
-      "id": 1854,
+      "id": 2034,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1058,8 +1157,8 @@
         "created_date": 1791919148000,
         "last_edited_user": "101250",
         "last_edited_date": 1794952334000,
-        "GlobalID": "{4E9C0543-DAD1-496A-B70B-66C59ACB223E}",
-        "OBJECTID": 1854,
+        "GlobalID": "{5840CDC7-41AD-4B51-B90C-09FAE1B4A05F}",
+        "OBJECTID": 2034,
         "Petition": "2026-072",
         "Petitioner": "Chris Ogunrinde - Ujenzi Partners LLC",
         "ExistZone": "N1-A",
@@ -1096,7 +1195,7 @@
     },
     {
       "type": "Feature",
-      "id": 1855,
+      "id": 2035,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1157,8 +1256,8 @@
         "created_date": 1784587216000,
         "last_edited_user": "101250",
         "last_edited_date": 1792016706000,
-        "GlobalID": "{653B897D-FDE2-4AFE-97A7-272B6DFD339A}",
-        "OBJECTID": 1855,
+        "GlobalID": "{3280EDA9-3C8A-4A0A-AA30-2940F09003A9}",
+        "OBJECTID": 2035,
         "Petition": "2026-048",
         "Petitioner": "RANGEWATER DEVELOPMENT, LLC",
         "ExistZone": "N1-A",
@@ -1195,7 +1294,7 @@
     },
     {
       "type": "Feature",
-      "id": 1856,
+      "id": 2036,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1244,8 +1343,8 @@
         "created_date": 1792188357000,
         "last_edited_user": "101250",
         "last_edited_date": 1792188992000,
-        "GlobalID": "{5EBE8F56-B717-4D45-95C9-8D37F6883477}",
-        "OBJECTID": 1856,
+        "GlobalID": "{5442C959-1ECD-40FC-98B2-968040DF571A}",
+        "OBJECTID": 2036,
         "Petition": "2026-074",
         "Petitioner": "University City Blvd LLC ",
         "ExistZone": "BP(CD)",
@@ -1282,7 +1381,7 @@
     },
     {
       "type": "Feature",
-      "id": 1857,
+      "id": 2037,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1343,8 +1442,8 @@
         "created_date": 1787071405000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887649000,
-        "GlobalID": "{D2EF94D1-4E99-4597-98D3-B777471AAC2C}",
-        "OBJECTID": 1857,
+        "GlobalID": "{6708250C-BB53-44B9-9DD0-E23418A0241B}",
+        "OBJECTID": 2037,
         "Petition": "2026-056",
         "Petitioner": "Eastway-Overlook LLC",
         "ExistZone": "OFC",
@@ -1381,7 +1480,7 @@
     },
     {
       "type": "Feature",
-      "id": 1858,
+      "id": 2038,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1514,8 +1613,8 @@
         "created_date": 1786994452000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887673000,
-        "GlobalID": "{D16FC77F-1D67-4BC4-8314-FED988BE7C08}",
-        "OBJECTID": 1858,
+        "GlobalID": "{1AFF0D73-8783-4D1F-BEE7-322DA09CE63A}",
+        "OBJECTID": 2038,
         "Petition": "2026-059",
         "Petitioner": "The United House of Prayer for All People of the C",
         "ExistZone": "CG",
@@ -1552,7 +1651,7 @@
     },
     {
       "type": "Feature",
-      "id": 1859,
+      "id": 2039,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1837,8 +1936,8 @@
         "created_date": 1773950485000,
         "last_edited_user": "101639",
         "last_edited_date": 1773951240000,
-        "GlobalID": "{0B08ECD7-68AB-4F6C-9E2B-D366DA3BE2C5}",
-        "OBJECTID": 1859,
+        "GlobalID": "{4FE8657E-09C3-4D2B-BF4F-C16EFDD8C518}",
+        "OBJECTID": 2039,
         "Petition": "2026-024",
         "Petitioner": "Summit Ave Development LLC",
         "ExistZone": "N1-D",
@@ -1875,7 +1974,7 @@
     },
     {
       "type": "Feature",
-      "id": 1860,
+      "id": 2040,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -1944,8 +2043,8 @@
         "created_date": 1789683458000,
         "last_edited_user": "100442",
         "last_edited_date": 1789683854000,
-        "GlobalID": "{D8642127-DCF3-46BD-9341-B037A01EC1C1}",
-        "OBJECTID": 1860,
+        "GlobalID": "{59C44F7A-71A0-43DE-BA22-74E0738C72EF}",
+        "OBJECTID": 2040,
         "Petition": "2026-070",
         "Petitioner": "Church-Overlook LLC",
         "ExistZone": "ML-2",
@@ -1982,7 +2081,7 @@
     },
     {
       "type": "Feature",
-      "id": 1861,
+      "id": 2041,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2075,8 +2174,8 @@
         "created_date": 1786995509000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887682000,
-        "GlobalID": "{D3E183F9-7AB1-4BA5-B1F1-D03A811DD4BE}",
-        "OBJECTID": 1861,
+        "GlobalID": "{263C937E-0CD7-42F1-A410-A1036D242037}",
+        "OBJECTID": 2041,
         "Petition": "2026-060",
         "Petitioner": "2130 North Tryon St. LLC",
         "ExistZone": "MUDD(CDO)",
@@ -2113,7 +2212,7 @@
     },
     {
       "type": "Feature",
-      "id": 1862,
+      "id": 2042,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2182,8 +2281,8 @@
         "created_date": 1722287753000,
         "last_edited_user": "101250",
         "last_edited_date": 1722287865000,
-        "GlobalID": "{A9C2244D-F148-4B94-BBFE-CBBBEE20E667}",
-        "OBJECTID": 1862,
+        "GlobalID": "{B5C0E3BF-8D5E-452D-8FBB-43BC219B9C0E}",
+        "OBJECTID": 2042,
         "Petition": "2024-091",
         "Petitioner": "Belmont Development Partners LLC",
         "ExistZone": "UR-3",
@@ -2220,7 +2319,7 @@
     },
     {
       "type": "Feature",
-      "id": 1863,
+      "id": 2043,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2665,8 +2764,8 @@
         "created_date": 1761173306000,
         "last_edited_user": "101639",
         "last_edited_date": 1761173871000,
-        "GlobalID": "{65DADA8B-AC8E-4EB6-9C26-B35C20D1D056}",
-        "OBJECTID": 1863,
+        "GlobalID": "{7039EE11-7A8B-4F55-AE13-E2AB33BF39FD}",
+        "OBJECTID": 2043,
         "Petition": "2025-120",
         "Petitioner": "American Tower Asset Sub LLC",
         "ExistZone": "N1-A",
@@ -2703,7 +2802,7 @@
     },
     {
       "type": "Feature",
-      "id": 1864,
+      "id": 2044,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2768,8 +2867,8 @@
         "created_date": 1792189089000,
         "last_edited_user": "101250",
         "last_edited_date": 1792189490000,
-        "GlobalID": "{E7AB6B68-D62D-43CE-8EAB-F59A1D1401AA}",
-        "OBJECTID": 1864,
+        "GlobalID": "{8DF3B61F-9E65-4D0E-B460-6A7B07CB7C34}",
+        "OBJECTID": 2044,
         "Petition": "2026-075",
         "Petitioner": "Steven Krause",
         "ExistZone": "N1-C",
@@ -2806,7 +2905,7 @@
     },
     {
       "type": "Feature",
-      "id": 1865,
+      "id": 2045,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2863,8 +2962,8 @@
         "created_date": 1794950641000,
         "last_edited_user": "101250",
         "last_edited_date": 1794950892000,
-        "GlobalID": "{DDBE9563-BF19-48EF-8F86-28FFA1B2E3F3}",
-        "OBJECTID": 1865,
+        "GlobalID": "{325DDCB8-7E99-46E1-A9E4-9452D87656E0}",
+        "OBJECTID": 2045,
         "Petition": "2026-084",
         "Petitioner": "Northway Homes LLC",
         "ExistZone": "NS",
@@ -2901,7 +3000,7 @@
     },
     {
       "type": "Feature",
-      "id": 1866,
+      "id": 2046,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -2986,8 +3085,8 @@
         "created_date": 1761173640000,
         "last_edited_user": "101639",
         "last_edited_date": 1761173871000,
-        "GlobalID": "{4FECAEC0-502D-4727-8951-A364A28E1C5E}",
-        "OBJECTID": 1866,
+        "GlobalID": "{FE812F67-7C52-4332-8239-2489C4A7F7AB}",
+        "OBJECTID": 2046,
         "Petition": "2025-120",
         "Petitioner": "American Tower Asset Sub LLC",
         "ExistZone": "O-9(CD)",
@@ -3024,7 +3123,7 @@
     },
     {
       "type": "Feature",
-      "id": 1867,
+      "id": 2047,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -3125,8 +3224,8 @@
         "created_date": 1789586804000,
         "last_edited_user": "100442",
         "last_edited_date": 1789586947000,
-        "GlobalID": "{B5772CAE-19AD-4A4E-9B65-34EFD22B4343}",
-        "OBJECTID": 1867,
+        "GlobalID": "{CD8406F2-D79A-4A43-90EF-24C64D906DF2}",
+        "OBJECTID": 2047,
         "Petition": "2026-069",
         "Petitioner": "D&K 2 Investment Group LLC",
         "ExistZone": "N1-A",
@@ -3163,7 +3262,7 @@
     },
     {
       "type": "Feature",
-      "id": 1868,
+      "id": 2048,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -3296,8 +3395,8 @@
         "created_date": 1781636222000,
         "last_edited_user": "101250",
         "last_edited_date": 1781716553000,
-        "GlobalID": "{55092C04-EB7C-4DDA-A6F9-5414B4B3BC1F}",
-        "OBJECTID": 1868,
+        "GlobalID": "{CF2060BB-B3B0-42B1-8789-D954008087E8}",
+        "OBJECTID": 2048,
         "Petition": "2026-043",
         "Petitioner": "Golden Ventures IX, LLC",
         "ExistZone": "NS",
@@ -3334,7 +3433,7 @@
     },
     {
       "type": "Feature",
-      "id": 1869,
+      "id": 2049,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -3419,8 +3518,8 @@
         "created_date": 1786646441000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887625000,
-        "GlobalID": "{2236D0FC-4868-4701-862F-060D29319BE3}",
-        "OBJECTID": 1869,
+        "GlobalID": "{7EC028E2-9EAC-4C0C-A8C9-3A01AD5D9D26}",
+        "OBJECTID": 2049,
         "Petition": "2026-054",
         "Petitioner": "Chisolm Communities, LLC",
         "ExistZone": "N1-A",
@@ -3457,7 +3556,7 @@
     },
     {
       "type": "Feature",
-      "id": 1870,
+      "id": 2050,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -3558,8 +3657,8 @@
         "created_date": 1735082899000,
         "last_edited_user": "101639",
         "last_edited_date": 1770942862000,
-        "GlobalID": "{9004D120-1FB9-492F-9215-62401C056A2C}",
-        "OBJECTID": 1870,
+        "GlobalID": "{80EF08A9-1578-4C40-909F-D11C19A6BD4F}",
+        "OBJECTID": 2050,
         "Petition": "2024-143",
         "Petitioner": "Panorama Development, LLC",
         "ExistZone": "ML-2(ANDO)",
@@ -3596,7 +3695,7 @@
     },
     {
       "type": "Feature",
-      "id": 1871,
+      "id": 2051,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -3785,8 +3884,8 @@
         "created_date": 1770933882000,
         "last_edited_user": "101639",
         "last_edited_date": 1770934188000,
-        "GlobalID": "{9553D568-CAE7-45EB-B46C-78BCF9B3C88D}",
-        "OBJECTID": 1871,
+        "GlobalID": "{F829DD1D-E4F6-4C67-99C6-F0F8DBC7D10D}",
+        "OBJECTID": 2051,
         "Petition": "2025-134",
         "Petitioner": "Stuart Hair",
         "ExistZone": "CG",
@@ -3823,7 +3922,7 @@
     },
     {
       "type": "Feature",
-      "id": 1872,
+      "id": 2052,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4084,8 +4183,8 @@
         "created_date": 1789499222000,
         "last_edited_user": "101250",
         "last_edited_date": 1794872238000,
-        "GlobalID": "{4DEAAF6E-FA4A-4438-A4A3-0E883780B6D4}",
-        "OBJECTID": 1872,
+        "GlobalID": "{806E9D93-E2E0-4A33-A31D-A417D7379A62}",
+        "OBJECTID": 2052,
         "Petition": "2026-065",
         "Petitioner": "IKEA Properties Inc",
         "ExistZone": "MUDD-O",
@@ -4122,7 +4221,7 @@
     },
     {
       "type": "Feature",
-      "id": 1873,
+      "id": 2053,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4307,8 +4406,8 @@
         "created_date": 1674759100000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494561000,
-        "GlobalID": "{58860254-5DBD-4EC8-BFE1-FBFB4DDAAA7B}",
-        "OBJECTID": 1873,
+        "GlobalID": "{7666240A-7A34-4BF0-BBF4-F23643CEA7A3}",
+        "OBJECTID": 2053,
         "Petition": "2022-159",
         "Petitioner": "Hopper Communities ",
         "ExistZone": "R-3",
@@ -4345,7 +4444,7 @@
     },
     {
       "type": "Feature",
-      "id": 1874,
+      "id": 2054,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4510,8 +4609,8 @@
         "created_date": 1792107935000,
         "last_edited_user": "101250",
         "last_edited_date": 1792172871000,
-        "GlobalID": "{3D2C9A4A-7B36-43DE-B879-4C5708AB1B92}",
-        "OBJECTID": 1874,
+        "GlobalID": "{FAE6B19C-3759-44EA-9F34-406D893DC150}",
+        "OBJECTID": 2054,
         "Petition": "2026-027",
         "Petitioner": "C4 Investments, LLC dba Crosland Southeast",
         "ExistZone": "RAC",
@@ -4548,7 +4647,7 @@
     },
     {
       "type": "Feature",
-      "id": 1875,
+      "id": 2055,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4621,8 +4720,8 @@
         "created_date": 1789587170000,
         "last_edited_user": "100442",
         "last_edited_date": 1789683857000,
-        "GlobalID": "{5ECBC14A-DF36-4A8D-8B47-409CDB528A45}",
-        "OBJECTID": 1875,
+        "GlobalID": "{91B462E0-C725-42CF-A28D-DC7684CD1DC2}",
+        "OBJECTID": 2055,
         "Petition": "2026-070",
         "Petitioner": "Church-Overlook LLC",
         "ExistZone": "N2-B",
@@ -4659,7 +4758,7 @@
     },
     {
       "type": "Feature",
-      "id": 1876,
+      "id": 2056,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4744,8 +4843,8 @@
         "created_date": 1788887858000,
         "last_edited_user": "101250",
         "last_edited_date": 1794952322000,
-        "GlobalID": "{E8205743-A6E6-4202-9ED7-E3F9B7985BEF}",
-        "OBJECTID": 1876,
+        "GlobalID": "{55B26594-0626-4FB2-8809-AB5099903D97}",
+        "OBJECTID": 2056,
         "Petition": "2026-064",
         "Petitioner": "GE Royal Eagle Businesses LLC",
         "ExistZone": "N1-B",
@@ -4782,7 +4881,7 @@
     },
     {
       "type": "Feature",
-      "id": 1877,
+      "id": 2057,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4831,8 +4930,8 @@
         "created_date": 1779137840000,
         "last_edited_user": "101639",
         "last_edited_date": 1779223594000,
-        "GlobalID": "{47A57E01-887D-4870-89F2-B6224361011F}",
-        "OBJECTID": 1877,
+        "GlobalID": "{21A13FAD-83E0-46F3-B2C3-0D57A14FF21E}",
+        "OBJECTID": 2057,
         "Petition": "2026-030",
         "Petitioner": "Olympia & Wright LLC",
         "ExistZone": "CG",
@@ -4869,7 +4968,7 @@
     },
     {
       "type": "Feature",
-      "id": 1878,
+      "id": 2058,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -4962,8 +5061,8 @@
         "created_date": 1779225582000,
         "last_edited_user": "101639",
         "last_edited_date": 1779225698000,
-        "GlobalID": "{7F73A1A5-6C9A-42C9-A237-35D15E4A67CC}",
-        "OBJECTID": 1878,
+        "GlobalID": "{9C8497A3-F1EB-4573-AB95-84DFB53043D8}",
+        "OBJECTID": 2058,
         "Petition": "2026-036",
         "Petitioner": "Culp Road Materials, LLC",
         "ExistZone": "ML-2(CD)",
@@ -5000,7 +5099,7 @@
     },
     {
       "type": "Feature",
-      "id": 1879,
+      "id": 2059,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5105,8 +5204,8 @@
         "created_date": 1742426241000,
         "last_edited_user": "101250",
         "last_edited_date": 1742426438000,
-        "GlobalID": "{36FD5D96-619E-422A-B6C9-3F5E018EED23}",
-        "OBJECTID": 1879,
+        "GlobalID": "{B3855250-5DAA-4E18-8364-F8F3136D1ADE}",
+        "OBJECTID": 2059,
         "Petition": "2025-035",
         "Petitioner": "Jose Anaya",
         "ExistZone": "MHP",
@@ -5143,7 +5242,7 @@
     },
     {
       "type": "Feature",
-      "id": 1880,
+      "id": 2060,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5220,8 +5319,8 @@
         "created_date": 1735082969000,
         "last_edited_user": "101639",
         "last_edited_date": 1770942866000,
-        "GlobalID": "{BF48BEC4-B0E7-4932-8986-A76E189D8CDA}",
-        "OBJECTID": 1880,
+        "GlobalID": "{25BB12D0-9CD3-479B-B897-474C7C0A961D}",
+        "OBJECTID": 2060,
         "Petition": "2024-143",
         "Petitioner": "Panorama Development, LLC",
         "ExistZone": "ML-1",
@@ -5258,7 +5357,7 @@
     },
     {
       "type": "Feature",
-      "id": 1881,
+      "id": 2061,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5479,8 +5578,8 @@
         "created_date": 1781634612000,
         "last_edited_user": "101250",
         "last_edited_date": 1781635943000,
-        "GlobalID": "{1FF0F055-E797-4EB1-8514-1E811AD89664}",
-        "OBJECTID": 1881,
+        "GlobalID": "{CDC6A7D2-809B-4DC6-995F-1EC3F0226565}",
+        "OBJECTID": 2061,
         "Petition": "2026-042",
         "Petitioner": "Eminent Investments LLC",
         "ExistZone": "O-2(CD)",
@@ -5517,7 +5616,7 @@
     },
     {
       "type": "Feature",
-      "id": 1882,
+      "id": 2062,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5854,8 +5953,8 @@
         "created_date": 1786993041000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887664000,
-        "GlobalID": "{7D96B0E3-079A-4B62-9370-C8807F650869}",
-        "OBJECTID": 1882,
+        "GlobalID": "{D0B39F66-6230-4722-9E47-D9F15463073D}",
+        "OBJECTID": 2062,
         "Petition": "2026-058",
         "Petitioner": "Pappas Properties Development LLC",
         "ExistZone": "ML-2",
@@ -5892,7 +5991,7 @@
     },
     {
       "type": "Feature",
-      "id": 1883,
+      "id": 2063,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -5953,8 +6052,8 @@
         "created_date": 1773950514000,
         "last_edited_user": "101639",
         "last_edited_date": 1773951285000,
-        "GlobalID": "{8DDB24E2-B99C-4457-83A4-824C3DB07F05}",
-        "OBJECTID": 1883,
+        "GlobalID": "{54067023-AB4B-4FA4-A666-2D9923CC3FE9}",
+        "OBJECTID": 2063,
         "Petition": "2026-024",
         "Petitioner": "Summit Ave Development LLC",
         "ExistZone": "OFC",
@@ -5991,7 +6090,7 @@
     },
     {
       "type": "Feature",
-      "id": 1884,
+      "id": 2064,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6044,8 +6143,8 @@
         "created_date": 1789583949000,
         "last_edited_user": "101250",
         "last_edited_date": 1794952331000,
-        "GlobalID": "{072F892D-4AEF-420B-B296-6816C47D0425}",
-        "OBJECTID": 1884,
+        "GlobalID": "{2359C4F8-D85F-4DC2-B41A-87F4CC2EEC16}",
+        "OBJECTID": 2064,
         "Petition": "2026-066",
         "Petitioner": "Leah Lee",
         "ExistZone": "N1-B",
@@ -6082,7 +6181,7 @@
     },
     {
       "type": "Feature",
-      "id": 1885,
+      "id": 2065,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6203,8 +6302,8 @@
         "created_date": 1680630607000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494567000,
-        "GlobalID": "{B06158C2-E441-4DD0-B999-7A55A1F5CD8F}",
-        "OBJECTID": 1885,
+        "GlobalID": "{193F2DE1-9D55-4906-B9AE-2011A661B57C}",
+        "OBJECTID": 2065,
         "Petition": "2022-203",
         "Petitioner": "Stavya, LLC",
         "ExistZone": "R-3",
@@ -6241,7 +6340,7 @@
     },
     {
       "type": "Feature",
-      "id": 1886,
+      "id": 2066,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -6306,8 +6405,8 @@
         "created_date": 1722275222000,
         "last_edited_user": "101250",
         "last_edited_date": 1722276478000,
-        "GlobalID": "{8172E9BB-F649-4BF1-BF7F-D98696D3F364}",
-        "OBJECTID": 1886,
+        "GlobalID": "{5D56FD37-A6CB-4BDC-90AF-84FD1B990015}",
+        "OBJECTID": 2066,
         "Petition": "2024-079",
         "Petitioner": "Merancas Holdings LLC",
         "ExistZone": "R-15PUD",
@@ -6344,7 +6443,7 @@
     },
     {
       "type": "Feature",
-      "id": 1887,
+      "id": 2067,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -7251,8 +7350,8 @@
         "created_date": 1770933675000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494183000,
-        "GlobalID": "{338281A4-4C54-4059-AEA3-2E9969382B7C}",
-        "OBJECTID": 1887,
+        "GlobalID": "{B720C863-56E0-48EF-88D2-12EEBD9E4E9D}",
+        "OBJECTID": 2067,
         "Petition": "2025-134",
         "Petitioner": "Stuart Hair",
         "ExistZone": "N1-A(ANDO)",
@@ -7289,7 +7388,7 @@
     },
     {
       "type": "Feature",
-      "id": 1888,
+      "id": 2068,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -7354,8 +7453,8 @@
         "created_date": 1748980757000,
         "last_edited_user": "101250",
         "last_edited_date": 1748980869000,
-        "GlobalID": "{51BCA252-8CFA-432E-83C0-5275F694F3F0}",
-        "OBJECTID": 1888,
+        "GlobalID": "{4343D7BF-4F8F-41BC-8DDA-F85638080FBE}",
+        "OBJECTID": 2068,
         "Petition": "2025-062",
         "Petitioner": " Wal-Mart Real Estate Business Trust",
         "ExistZone": "B-1(SCD)",
@@ -7392,7 +7491,7 @@
     },
     {
       "type": "Feature",
-      "id": 1889,
+      "id": 2069,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -7509,8 +7608,8 @@
         "created_date": 1763666462000,
         "last_edited_user": "101639",
         "last_edited_date": 1763666663000,
-        "GlobalID": "{FC40A87E-EAA6-47A6-98B0-C74A0311F3F8}",
-        "OBJECTID": 1889,
+        "GlobalID": "{6C37E724-2E72-486B-9374-87007E748195}",
+        "OBJECTID": 2069,
         "Petition": "2025-124",
         "Petitioner": "Graham Drury",
         "ExistZone": "N1-A",
@@ -7547,7 +7646,7 @@
     },
     {
       "type": "Feature",
-      "id": 1890,
+      "id": 2070,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -7696,8 +7795,8 @@
         "created_date": 1794876446000,
         "last_edited_user": "106585",
         "last_edited_date": 1794877041000,
-        "GlobalID": "{FCB04F63-969A-44AD-A94C-F7304B246D5C}",
-        "OBJECTID": 1890,
+        "GlobalID": "{2BDB3EEE-CE36-45E7-A11E-10F250051357}",
+        "OBJECTID": 2070,
         "Petition": "2026-083",
         "Petitioner": "The Paces Foundation, Inc.",
         "ExistZone": "CG",
@@ -7734,7 +7833,130 @@
     },
     {
       "type": "Feature",
-      "id": 1891,
+      "id": 2071,
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -80.80057930081414,
+              35.19530724233785
+            ],
+            [
+              -80.80052068391721,
+              35.1955332354674
+            ],
+            [
+              -80.80051869900512,
+              35.19554122430708
+            ],
+            [
+              -80.80056753229978,
+              35.1955512045795
+            ],
+            [
+              -80.80095776184783,
+              35.19563095465802
+            ],
+            [
+              -80.80097996000205,
+              35.19563549167467
+            ],
+            [
+              -80.80181496378735,
+              35.19580613129777
+            ],
+            [
+              -80.80200305946498,
+              35.19550909242218
+            ],
+            [
+              -80.80166059892082,
+              35.19545555711151
+            ],
+            [
+              -80.80149588578168,
+              35.195425390804054
+            ],
+            [
+              -80.80133074126518,
+              35.19539520321871
+            ],
+            [
+              -80.8011651880433,
+              35.19536488409078
+            ],
+            [
+              -80.80100521748687,
+              35.1953343768158
+            ],
+            [
+              -80.80084047699347,
+              35.195304275297964
+            ],
+            [
+              -80.80068311542541,
+              35.19527658680472
+            ],
+            [
+              -80.80063620777922,
+              35.195268333276594
+            ],
+            [
+              -80.80058731931686,
+              35.195259731357815
+            ],
+            [
+              -80.80057930081414,
+              35.19530724233785
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "created_user": "106585",
+        "created_date": 1796931083000,
+        "last_edited_user": "106585",
+        "last_edited_date": 1796931475000,
+        "GlobalID": "{7DB921BC-5B01-4F3E-8E56-8E284E3AC9AD}",
+        "OBJECTID": 2071,
+        "Petition": "2026-089",
+        "Petitioner": "Durr Capital Group",
+        "ExistZone": "N1-C",
+        "ReqZone": "N1-F(CD)",
+        "Type": "CD",
+        "SPA": "no",
+        "Overlay": "none",
+        "INNOV": "NO",
+        "Acres": 1,
+        "PetAcres": 1,
+        "Water": "CMUD",
+        "Sewer": "CMUD",
+        "CityLimit": "YES",
+        "ZoningMap": "112",
+        "ODZ": null,
+        "CCW": "Wedge",
+        "ServiceArea": "District1",
+        "LuseStaff": null,
+        "UrbanDesign": null,
+        "RezoneStaff": null,
+        "Consistent": null,
+        "ProtestPet": null,
+        "Received": 1796792400000,
+        "Approved": null,
+        "Status": "Pen",
+        "Hyperlink": "https://www.charlottenc.gov/Growth-and-Development/Planning-and-Development/Rezoning/2026/2026-089",
+        "Corrective": null,
+        "Verified": null,
+        "Propluse": null,
+        "Split": null,
+        "SHAPE.STArea()": 45736.96812304688,
+        "SHAPE.STLength()": 1058.0520150430757
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2072,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -7827,8 +8049,8 @@
         "created_date": 1763666808000,
         "last_edited_user": "101639",
         "last_edited_date": 1763672027000,
-        "GlobalID": "{51E505EA-1474-43CD-AFF6-D6152365E7B4}",
-        "OBJECTID": 1891,
+        "GlobalID": "{2460B674-B9EE-48B8-A5F0-0ECCCACFABF0}",
+        "OBJECTID": 2072,
         "Petition": "2025-125",
         "Petitioner": "Josh Gill",
         "ExistZone": "N1-A",
@@ -7865,7 +8087,7 @@
     },
     {
       "type": "Feature",
-      "id": 1892,
+      "id": 2073,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8246,8 +8468,8 @@
         "created_date": 1796154813000,
         "last_edited_user": "106585",
         "last_edited_date": 1796338545000,
-        "GlobalID": "{473CA741-EFEE-43E3-A318-96127E37115C}",
-        "OBJECTID": 1892,
+        "GlobalID": "{74D1EF17-DC76-4F59-AB6A-4F83A33610F5}",
+        "OBJECTID": 2073,
         "Petition": "2026-086",
         "Petitioner": "Investicore 77 Centre Drive, LLC",
         "ExistZone": "ML-2",
@@ -8284,7 +8506,7 @@
     },
     {
       "type": "Feature",
-      "id": 1893,
+      "id": 2074,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8489,8 +8711,8 @@
         "created_date": 1773942648000,
         "last_edited_user": "101639",
         "last_edited_date": 1773942788000,
-        "GlobalID": "{D46EEBC9-FD66-41A8-B88D-5D54839CD721}",
-        "OBJECTID": 1893,
+        "GlobalID": "{DB13C278-A047-415D-A4E9-8BAE8DC5981B}",
+        "OBJECTID": 2074,
         "Petition": "2026-014",
         "Petitioner": "TRUE HOMES, LLC.",
         "ExistZone": "B-1(CD)",
@@ -8527,7 +8749,7 @@
     },
     {
       "type": "Feature",
-      "id": 1894,
+      "id": 2075,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8588,8 +8810,8 @@
         "created_date": 1785870836000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887617000,
-        "GlobalID": "{D2B6A642-576C-4EAE-A4B0-68233AC682DC}",
-        "OBJECTID": 1894,
+        "GlobalID": "{5DB30824-9A41-4A70-8376-8A18469478B1}",
+        "OBJECTID": 2075,
         "Petition": "2026-053",
         "Petitioner": "Preferred Parking Service, LLC",
         "ExistZone": "N2-C",
@@ -8626,7 +8848,7 @@
     },
     {
       "type": "Feature",
-      "id": 1895,
+      "id": 2076,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8719,8 +8941,8 @@
         "created_date": 1786742501000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887657000,
-        "GlobalID": "{28F2E56D-8DAC-4C65-8D5A-104361B6C378}",
-        "OBJECTID": 1895,
+        "GlobalID": "{301A5DF2-C9A3-4A4A-A335-5622FAE12F34}",
+        "OBJECTID": 2076,
         "Petition": "2026-057",
         "Petitioner": "Dash In Food Stores, Inc.",
         "ExistZone": "B-1(CD)(ANDO)",
@@ -8757,7 +8979,7 @@
     },
     {
       "type": "Feature",
-      "id": 1896,
+      "id": 2077,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8898,8 +9120,8 @@
         "created_date": 1748980980000,
         "last_edited_user": "101250",
         "last_edited_date": 1748992933000,
-        "GlobalID": "{7DCEA84C-4F80-4F65-BA1E-FC2307214756}",
-        "OBJECTID": 1896,
+        "GlobalID": "{4B2BF595-5277-4F43-835F-34CC2642B502}",
+        "OBJECTID": 2077,
         "Petition": "2025-063",
         "Petitioner": "Northwood Ravin",
         "ExistZone": "OFC",
@@ -8936,7 +9158,7 @@
     },
     {
       "type": "Feature",
-      "id": 1897,
+      "id": 2078,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -8993,8 +9215,8 @@
         "created_date": 1791919607000,
         "last_edited_user": "100442",
         "last_edited_date": 1791919836000,
-        "GlobalID": "{A102ACB6-4F4D-4DED-8E64-C4CF91FDAC1B}",
-        "OBJECTID": 1897,
+        "GlobalID": "{7EBEB986-6C8A-4D1F-BD5F-CBD871CC5E9C}",
+        "OBJECTID": 2078,
         "Petition": "2026-073",
         "Petitioner": "Spay Neuter Charlotte",
         "ExistZone": "ML-2",
@@ -9031,7 +9253,7 @@
     },
     {
       "type": "Feature",
-      "id": 1898,
+      "id": 2079,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9156,8 +9378,8 @@
         "created_date": 1784581462000,
         "last_edited_user": "101250",
         "last_edited_date": 1784581569000,
-        "GlobalID": "{21148F44-1B9C-4645-B602-08D92B39A261}",
-        "OBJECTID": 1898,
+        "GlobalID": "{1E7D4AE5-0DA5-4BBB-8001-2B86D03A5AFE}",
+        "OBJECTID": 2079,
         "Petition": "2026-051",
         "Petitioner": "Kittle Property Group, Inc.",
         "ExistZone": "N1-A",
@@ -9194,7 +9416,7 @@
     },
     {
       "type": "Feature",
-      "id": 1899,
+      "id": 2080,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9315,8 +9537,8 @@
         "created_date": 1796158112000,
         "last_edited_user": "106585",
         "last_edited_date": 1796160981000,
-        "GlobalID": "{019FB956-9C1F-410D-B1FC-24FE022ABDCD}",
-        "OBJECTID": 1899,
+        "GlobalID": "{6319FC69-922D-4385-AD96-38B0FE45914D}",
+        "OBJECTID": 2080,
         "Petition": "2026-087",
         "Petitioner": "Sean A. Burst",
         "ExistZone": "N1-A",
@@ -9353,7 +9575,7 @@
     },
     {
       "type": "Feature",
-      "id": 1900,
+      "id": 2081,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9434,8 +9656,8 @@
         "created_date": 1781638777000,
         "last_edited_user": "99930",
         "last_edited_date": 1781810731000,
-        "GlobalID": "{92214397-C0AA-42C1-9C9D-161419524772}",
-        "OBJECTID": 1900,
+        "GlobalID": "{5A9326B3-85D3-4613-83A3-859FBB7C5FC0}",
+        "OBJECTID": 2081,
         "Petition": "2026-045",
         "Petitioner": "Saraya Investment Holdings, LLC",
         "ExistZone": "N1-A",
@@ -9472,7 +9694,7 @@
     },
     {
       "type": "Feature",
-      "id": 1901,
+      "id": 2082,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9529,8 +9751,8 @@
         "created_date": 1792606403000,
         "last_edited_user": "101250",
         "last_edited_date": 1792606409000,
-        "GlobalID": "{6B562B03-FE20-4EFD-A559-7355FE96AD31}",
-        "OBJECTID": 1901,
+        "GlobalID": "{1239EA4F-BE8E-47EA-A891-879717D88FFD}",
+        "OBJECTID": 2082,
         "Petition": "2026-076",
         "Petitioner": "Greg Smith",
         "ExistZone": "ML-2",
@@ -9567,7 +9789,7 @@
     },
     {
       "type": "Feature",
-      "id": 1902,
+      "id": 2083,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9876,8 +10098,8 @@
         "created_date": 1784159211000,
         "last_edited_user": "101250",
         "last_edited_date": 1784587912000,
-        "GlobalID": "{BC172BA7-9987-497C-AD80-E6CEE6ED1859}",
-        "OBJECTID": 1902,
+        "GlobalID": "{24E61E75-3F76-4B6F-A739-9FCB6F6377E3}",
+        "OBJECTID": 2083,
         "Petition": "2026-048",
         "Petitioner": "RANGEWATER DEVELOPMENT, LLC",
         "ExistZone": "N1-A",
@@ -9914,7 +10136,7 @@
     },
     {
       "type": "Feature",
-      "id": 1903,
+      "id": 2084,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -9963,8 +10185,8 @@
         "created_date": 1794871636000,
         "last_edited_user": "101250",
         "last_edited_date": 1794872081000,
-        "GlobalID": "{21C78FA6-A2E9-443F-8529-6321B5AD6F2C}",
-        "OBJECTID": 1903,
+        "GlobalID": "{F8EA8503-90DF-40D3-A0EB-2C722A393FED}",
+        "OBJECTID": 2084,
         "Petition": "2026-079",
         "Petitioner": "Eagle I Property Group",
         "ExistZone": "B-2(CD)",
@@ -10001,7 +10223,7 @@
     },
     {
       "type": "Feature",
-      "id": 1904,
+      "id": 2085,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10166,8 +10388,8 @@
         "created_date": 1788887282000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887558000,
-        "GlobalID": "{7C904C6B-BC34-489A-B3FF-05930A6B4143}",
-        "OBJECTID": 1904,
+        "GlobalID": "{1F12D900-BFC7-43B9-811D-44ADDBF4B789}",
+        "OBJECTID": 2085,
         "Petition": "2026-063",
         "Petitioner": "Eugene Kim",
         "ExistZone": "N1-B",
@@ -10204,7 +10426,7 @@
     },
     {
       "type": "Feature",
-      "id": 1905,
+      "id": 2086,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10437,8 +10659,8 @@
         "created_date": 1773949678000,
         "last_edited_user": "101639",
         "last_edited_date": 1773951274000,
-        "GlobalID": "{3EF3E4DC-8EA9-4494-AAE1-20FF58DA0E91}",
-        "OBJECTID": 1905,
+        "GlobalID": "{A617B865-D7BA-49AB-BB66-9033F4A7228C}",
+        "OBJECTID": 2086,
         "Petition": "2026-024",
         "Petitioner": "Summit Ave Development LLC",
         "ExistZone": "ML-1",
@@ -10475,7 +10697,7 @@
     },
     {
       "type": "Feature",
-      "id": 1906,
+      "id": 2087,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10532,8 +10754,8 @@
         "created_date": 1786647202000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887633000,
-        "GlobalID": "{E6940342-DE35-4234-9528-17945F94FD3C}",
-        "OBJECTID": 1906,
+        "GlobalID": "{DED3B677-560C-490E-8C42-50FE7732B789}",
+        "OBJECTID": 2087,
         "Petition": "2026-055",
         "Petitioner": "Sameer Gupta",
         "ExistZone": "N1-A",
@@ -10570,7 +10792,7 @@
     },
     {
       "type": "Feature",
-      "id": 1907,
+      "id": 2088,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -10939,8 +11161,8 @@
         "created_date": 1787073768000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887571000,
-        "GlobalID": "{626A431A-1477-4F89-B734-E4E54561375C}",
-        "OBJECTID": 1907,
+        "GlobalID": "{5A7ADA29-BB52-45F5-8314-645850192FE9}",
+        "OBJECTID": 2088,
         "Petition": "2026-062",
         "Petitioner": "AAC Moody Lake Land, LLC",
         "ExistZone": "MUDD-O(ANDO)",
@@ -10977,7 +11199,7 @@
     },
     {
       "type": "Feature",
-      "id": 1908,
+      "id": 2089,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11190,8 +11412,8 @@
         "created_date": 1722275165000,
         "last_edited_user": "101250",
         "last_edited_date": 1722276440000,
-        "GlobalID": "{26F0E91C-0CCD-48DA-ABEB-C7C304BC89A3}",
-        "OBJECTID": 1908,
+        "GlobalID": "{2C554C70-A75A-4BC5-8464-69DD3FA0A34C}",
+        "OBJECTID": 2089,
         "Petition": "2024-079",
         "Petitioner": "Merancas Holdings LLC",
         "ExistZone": "N1-A",
@@ -11228,7 +11450,7 @@
     },
     {
       "type": "Feature",
-      "id": 1909,
+      "id": 2090,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11393,8 +11615,8 @@
         "created_date": 1794949597000,
         "last_edited_user": "101250",
         "last_edited_date": 1794950887000,
-        "GlobalID": "{ACA144A6-BFCB-4F0A-803B-AB3B6CEE0AAC}",
-        "OBJECTID": 1909,
+        "GlobalID": "{20ECB6A9-C76F-4B69-9B14-41D370F9BA78}",
+        "OBJECTID": 2090,
         "Petition": "2026-084",
         "Petitioner": "Northway Homes LLC",
         "ExistZone": "R-12MF(CD)",
@@ -11431,7 +11653,7 @@
     },
     {
       "type": "Feature",
-      "id": 1910,
+      "id": 2091,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11468,8 +11690,8 @@
         "created_date": 1758045016000,
         "last_edited_user": "101250",
         "last_edited_date": 1758045194000,
-        "GlobalID": "{2070A8D8-F382-48F0-9852-D951FEAEEDF9}",
-        "OBJECTID": 1910,
+        "GlobalID": "{C2957B88-79F8-448A-888B-1468F3745D88}",
+        "OBJECTID": 2091,
         "Petition": "2025-106",
         "Petitioner": "Mary Martin",
         "ExistZone": "I-2(CD)",
@@ -11506,7 +11728,7 @@
     },
     {
       "type": "Feature",
-      "id": 1911,
+      "id": 2092,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11583,8 +11805,8 @@
         "created_date": 1786736408000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887642000,
-        "GlobalID": "{C1EF4586-E30F-49AB-9468-08D67CAC2E93}",
-        "OBJECTID": 1911,
+        "GlobalID": "{AED2E79A-5026-4DB9-9223-FB652D0A072A}",
+        "OBJECTID": 2092,
         "Petition": "2026-056",
         "Petitioner": "Eastway-Overlook LLC",
         "ExistZone": "N2-B",
@@ -11621,7 +11843,7 @@
     },
     {
       "type": "Feature",
-      "id": 1912,
+      "id": 2093,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11682,8 +11904,8 @@
         "created_date": 1770940020000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494511000,
-        "GlobalID": "{05F17FD2-9137-4A55-89DC-44EC702422A5}",
-        "OBJECTID": 1912,
+        "GlobalID": "{2C3D061E-D2C4-4B59-8A92-7AF9B237E363}",
+        "OBJECTID": 2093,
         "Petition": "2026-007",
         "Petitioner": "Ramana Atmakuru",
         "ExistZone": "R-3",
@@ -11720,7 +11942,7 @@
     },
     {
       "type": "Feature",
-      "id": 1913,
+      "id": 2094,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11845,8 +12067,8 @@
         "created_date": 1786997572000,
         "last_edited_user": "100442",
         "last_edited_date": 1788887689000,
-        "GlobalID": "{B500C9F5-8EB2-4B16-B449-261915BD7DBF}",
-        "OBJECTID": 1913,
+        "GlobalID": "{F03FC33B-BD4E-42ED-940A-CC960E23E71D}",
+        "OBJECTID": 2094,
         "Petition": "2026-061",
         "Petitioner": "Advisory Services LLC",
         "ExistZone": "N1-A",
@@ -11883,7 +12105,7 @@
     },
     {
       "type": "Feature",
-      "id": 1914,
+      "id": 2095,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -11972,8 +12194,8 @@
         "created_date": 1781554154000,
         "last_edited_user": "101250",
         "last_edited_date": 1781554846000,
-        "GlobalID": "{A721BF15-C1BF-456D-ACE1-1B649504E69D}",
-        "OBJECTID": 1914,
+        "GlobalID": "{B64146DA-0328-4C0B-B042-72590DF0E63B}",
+        "OBJECTID": 2095,
         "Petition": "2026-038",
         "Petitioner": "Milan Real Estate LLC",
         "ExistZone": "ML-1",
@@ -12010,7 +12232,7 @@
     },
     {
       "type": "Feature",
-      "id": 1915,
+      "id": 2096,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12175,8 +12397,8 @@
         "created_date": 1789585157000,
         "last_edited_user": "101250",
         "last_edited_date": 1794872235000,
-        "GlobalID": "{BB87D381-9143-470D-A3C9-7553B128021C}",
-        "OBJECTID": 1915,
+        "GlobalID": "{D09DB27C-55E5-44C8-8C9D-70642F2E5022}",
+        "OBJECTID": 2096,
         "Petition": "2026-068",
         "Petitioner": "Hendrick Automotive Group",
         "ExistZone": "B-2(CD)",
@@ -12213,7 +12435,7 @@
     },
     {
       "type": "Feature",
-      "id": 1916,
+      "id": 2097,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12310,8 +12532,8 @@
         "created_date": 1773950537000,
         "last_edited_user": "101639",
         "last_edited_date": 1773951280000,
-        "GlobalID": "{203FCBAD-3619-404C-B2B3-FAA161EFC03B}",
-        "OBJECTID": 1916,
+        "GlobalID": "{C5D2E79E-C38C-4A45-9124-E2C162989D21}",
+        "OBJECTID": 2097,
         "Petition": "2026-024",
         "Petitioner": "Summit Ave Development LLC",
         "ExistZone": "ML-2",
@@ -12348,7 +12570,7 @@
     },
     {
       "type": "Feature",
-      "id": 1917,
+      "id": 2098,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12397,8 +12619,8 @@
         "created_date": 1794873051000,
         "last_edited_user": "106585",
         "last_edited_date": 1794873422000,
-        "GlobalID": "{3C913505-EA9D-4079-AB96-A26574136ABC}",
-        "OBJECTID": 1917,
+        "GlobalID": "{8869AF05-7C61-4E06-97A7-42590011995E}",
+        "OBJECTID": 2098,
         "Petition": "2026-080",
         "Petitioner": "Arthur Griffin",
         "ExistZone": "NS",
@@ -12435,7 +12657,7 @@
     },
     {
       "type": "Feature",
-      "id": 1918,
+      "id": 2099,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12604,8 +12826,8 @@
         "created_date": 1773952042000,
         "last_edited_user": "101639",
         "last_edited_date": 1773952177000,
-        "GlobalID": "{40E77687-041B-429C-AB90-4411B8431A68}",
-        "OBJECTID": 1918,
+        "GlobalID": "{CAFC6E90-9580-4804-B151-5556AED23425}",
+        "OBJECTID": 2099,
         "Petition": "2026-025",
         "Petitioner": "Olympia & Wright Homes",
         "ExistZone": "INST(CD)",
@@ -12642,7 +12864,7 @@
     },
     {
       "type": "Feature",
-      "id": 1919,
+      "id": 2100,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12751,8 +12973,8 @@
         "created_date": 1742583634000,
         "last_edited_user": "101250",
         "last_edited_date": 1742584405000,
-        "GlobalID": "{92232446-F1E1-4468-8B34-A6A27D34F3A8}",
-        "OBJECTID": 1919,
+        "GlobalID": "{385E2016-F8D0-43B5-8003-FF452C0101EA}",
+        "OBJECTID": 2100,
         "Petition": "2025-036",
         "Petitioner": "Rangeworks",
         "ExistZone": "NC",
@@ -12789,7 +13011,7 @@
     },
     {
       "type": "Feature",
-      "id": 1920,
+      "id": 2101,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -12894,8 +13116,8 @@
         "created_date": 1738103196000,
         "last_edited_user": "101250",
         "last_edited_date": 1740091318000,
-        "GlobalID": "{A21A0D36-4DD4-41C6-AC6D-626CF5D7809B}",
-        "OBJECTID": 1920,
+        "GlobalID": "{0A7DB939-15E4-4905-8DCE-FA82D556D2CE}",
+        "OBJECTID": 2101,
         "Petition": "2025-008",
         "Petitioner": "RR Parkwood, LLC",
         "ExistZone": "NS",
@@ -12932,7 +13154,7 @@
     },
     {
       "type": "Feature",
-      "id": 1921,
+      "id": 2102,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -13081,8 +13303,8 @@
         "created_date": 1794876677000,
         "last_edited_user": "106585",
         "last_edited_date": 1794877002000,
-        "GlobalID": "{2EED70DE-04AA-4788-99EA-0120C61F0276}",
-        "OBJECTID": 1921,
+        "GlobalID": "{96AAD60F-11CC-4396-9315-A29C12338DD0}",
+        "OBJECTID": 2102,
         "Petition": "2026-083",
         "Petitioner": "The Paces Foundation, Inc.",
         "ExistZone": "OFC",
@@ -13119,7 +13341,7 @@
     },
     {
       "type": "Feature",
-      "id": 1922,
+      "id": 2103,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -13180,8 +13402,8 @@
         "created_date": 1749769883000,
         "last_edited_user": "101250",
         "last_edited_date": 1782422741000,
-        "GlobalID": "{DE7C2A8E-E7B8-487C-8C70-A7F87EBC5B5B}",
-        "OBJECTID": 1922,
+        "GlobalID": "{40FE5A0F-CD4E-4D6D-9428-C869210CC095}",
+        "OBJECTID": 2103,
         "Petition": "2025-059",
         "Petitioner": "StudioOne9 Architecture, PLLC",
         "ExistZone": "N1-A",
@@ -13218,7 +13440,7 @@
     },
     {
       "type": "Feature",
-      "id": 1923,
+      "id": 2104,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -13323,8 +13545,8 @@
         "created_date": 1779225441000,
         "last_edited_user": "101639",
         "last_edited_date": 1780439151000,
-        "GlobalID": "{839C8CC4-A68D-4B97-896D-980E64673BAC}",
-        "OBJECTID": 1923,
+        "GlobalID": "{DE672DCA-FCB7-478A-828C-775BC87FB83C}",
+        "OBJECTID": 2104,
         "Petition": "2026-036",
         "Petitioner": "Culp Road Materials, LLC",
         "ExistZone": "N1-A",
@@ -13361,7 +13583,7 @@
     },
     {
       "type": "Feature",
-      "id": 1924,
+      "id": 2105,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -13942,8 +14164,8 @@
         "created_date": 1770932147000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494185000,
-        "GlobalID": "{0B0E8086-DE48-48FF-AEAF-AFA406E3B660}",
-        "OBJECTID": 1924,
+        "GlobalID": "{6C25FB42-9332-411D-9F36-1E4B213348D8}",
+        "OBJECTID": 2105,
         "Petition": "2025-134",
         "Petitioner": "Stuart Hair",
         "ExistZone": "N1-A",
@@ -13980,7 +14202,7 @@
     },
     {
       "type": "Feature",
-      "id": 1925,
+      "id": 2106,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -14249,8 +14471,8 @@
         "created_date": 1753146101000,
         "last_edited_user": "101639",
         "last_edited_date": 1755288128000,
-        "GlobalID": "{540F70ED-1900-45F2-8B1C-FE469908D9DD}",
-        "OBJECTID": 1925,
+        "GlobalID": "{ED98BA01-2A45-4C23-BA34-00BC467E9D8A}",
+        "OBJECTID": 2106,
         "Petition": "2025-089",
         "Petitioner": "American Asset Corporation",
         "ExistZone": "CC",
@@ -14287,7 +14509,7 @@
     },
     {
       "type": "Feature",
-      "id": 1926,
+      "id": 2107,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -14468,8 +14690,8 @@
         "created_date": 1794873928000,
         "last_edited_user": "106585",
         "last_edited_date": 1794874325000,
-        "GlobalID": "{F70D099E-AE94-4DF2-B9E4-600BB707B22E}",
-        "OBJECTID": 1926,
+        "GlobalID": "{7985861B-E47B-47E4-96C6-AA23A719A12E}",
+        "OBJECTID": 2107,
         "Petition": "2026-081",
         "Petitioner": "Singh Development, LLC",
         "ExistZone": "R-12MF(CD)",
@@ -14506,7 +14728,7 @@
     },
     {
       "type": "Feature",
-      "id": 1927,
+      "id": 2108,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -14707,8 +14929,8 @@
         "created_date": 1750716685000,
         "last_edited_user": "101250",
         "last_edited_date": 1750716886000,
-        "GlobalID": "{0C92ABFF-96D3-473D-9789-7D905F99707F}",
-        "OBJECTID": 1927,
+        "GlobalID": "{8011620F-92F5-4987-9FC1-0D33A76E4BF0}",
+        "OBJECTID": 2108,
         "Petition": "2025-072",
         "Petitioner": "Lincoln Property Company",
         "ExistZone": "OFC",
@@ -14745,7 +14967,7 @@
     },
     {
       "type": "Feature",
-      "id": 1928,
+      "id": 2109,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -14866,8 +15088,8 @@
         "created_date": 1789587955000,
         "last_edited_user": "100442",
         "last_edited_date": 1789673686000,
-        "GlobalID": "{E19098D1-F02A-42FA-BB38-4DCD7F941766}",
-        "OBJECTID": 1928,
+        "GlobalID": "{0E7F53A9-D215-4833-BA13-EB48DA87C450}",
+        "OBJECTID": 2109,
         "Petition": "2026-071",
         "Petitioner": "Davis Moore Investment Management, LLLC",
         "ExistZone": "OFC",
@@ -14904,7 +15126,7 @@
     },
     {
       "type": "Feature",
-      "id": 1929,
+      "id": 2110,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15045,8 +15267,8 @@
         "created_date": 1770940297000,
         "last_edited_user": "101250",
         "last_edited_date": 1782494537000,
-        "GlobalID": "{54EDE224-F197-4365-AD54-447B3234AF5C}",
-        "OBJECTID": 1929,
+        "GlobalID": "{D1E7E9ED-D9DC-48C4-A0DB-4C0C7E17D00C}",
+        "OBJECTID": 2110,
         "Petition": "2026-008",
         "Petitioner": "COLLABDEV6 LLC",
         "ExistZone": "I-1(CD)",
@@ -15083,7 +15305,7 @@
     },
     {
       "type": "Feature",
-      "id": 1930,
+      "id": 2111,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15184,8 +15406,8 @@
         "created_date": 1784156531000,
         "last_edited_user": "101250",
         "last_edited_date": 1784156891000,
-        "GlobalID": "{F90B4511-505B-44BE-A58C-E434BCEF77D0}",
-        "OBJECTID": 1930,
+        "GlobalID": "{9347E29C-A58A-4BDF-8420-BFE71CD47A03}",
+        "OBJECTID": 2111,
         "Petition": "2026-047",
         "Petitioner": "Kinship Plot, Inc.",
         "ExistZone": "N1-A",
@@ -15222,7 +15444,7 @@
     },
     {
       "type": "Feature",
-      "id": 1931,
+      "id": 2112,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15467,8 +15689,8 @@
         "created_date": 1776124979000,
         "last_edited_user": "101250",
         "last_edited_date": 1792172895000,
-        "GlobalID": "{59CA6EF0-16E4-4933-86B2-28BA361017A7}",
-        "OBJECTID": 1931,
+        "GlobalID": "{BA2BA1B3-BCFB-497B-985D-DAD8F68CAFB6}",
+        "OBJECTID": 2112,
         "Petition": "2026-027",
         "Petitioner": "C4 Investments, LLC dba Crosland Southeast",
         "ExistZone": "RAC",
@@ -15505,7 +15727,7 @@
     },
     {
       "type": "Feature",
-      "id": 1932,
+      "id": 2113,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15634,8 +15856,8 @@
         "created_date": 1773949315000,
         "last_edited_user": "101639",
         "last_edited_date": 1773949499000,
-        "GlobalID": "{8BF0A8D2-E832-4072-AB6E-8EEE297B35EB}",
-        "OBJECTID": 1932,
+        "GlobalID": "{BFE72929-8FFE-444E-95B0-89F47666AAD1}",
+        "OBJECTID": 2113,
         "Petition": "2026-023",
         "Petitioner": "Middleburg",
         "ExistZone": "CG",
@@ -15672,7 +15894,7 @@
     },
     {
       "type": "Feature",
-      "id": 1933,
+      "id": 2114,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15733,8 +15955,8 @@
         "created_date": 1794875577000,
         "last_edited_user": "106585",
         "last_edited_date": 1795469345000,
-        "GlobalID": "{9919596E-1356-4186-A5F1-873AB40C164A}",
-        "OBJECTID": 1933,
+        "GlobalID": "{7B69B68B-6D57-4592-8AE8-EEEE62AE72ED}",
+        "OBJECTID": 2114,
         "Petition": "2026-082",
         "Petitioner": "Circle K Stores Inc.",
         "ExistZone": "B-1(CD)",
@@ -15771,7 +15993,7 @@
     },
     {
       "type": "Feature",
-      "id": 1934,
+      "id": 2115,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -15848,8 +16070,8 @@
         "created_date": 1792190656000,
         "last_edited_user": "101250",
         "last_edited_date": 1792190875000,
-        "GlobalID": "{47F35B33-D828-461B-AE87-DACDAD012328}",
-        "OBJECTID": 1934,
+        "GlobalID": "{B6412A66-AD76-48A3-B671-E024CB28B534}",
+        "OBJECTID": 2115,
         "Petition": "2026-077",
         "Petitioner": "Keen Homecrafters LLC",
         "ExistZone": "N1-A",
@@ -15886,7 +16108,7 @@
     },
     {
       "type": "Feature",
-      "id": 1935,
+      "id": 2116,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -16047,8 +16269,8 @@
         "created_date": 1796155531000,
         "last_edited_user": "106585",
         "last_edited_date": 1796338578000,
-        "GlobalID": "{CF446E5A-1610-4227-96F1-4669C79EFD9C}",
-        "OBJECTID": 1935,
+        "GlobalID": "{4F35C00C-FFCD-487C-B2FB-BDD058C48255}",
+        "OBJECTID": 2116,
         "Petition": "2026-086",
         "Petitioner": "Investicore 77 Centre Drive, LLC",
         "ExistZone": "ML-1",
@@ -16085,7 +16307,7 @@
     },
     {
       "type": "Feature",
-      "id": 1936,
+      "id": 2117,
       "geometry": {
         "type": "Polygon",
         "coordinates": [
@@ -16134,8 +16356,8 @@
         "created_date": 1758044960000,
         "last_edited_user": "101250",
         "last_edited_date": 1758045176000,
-        "GlobalID": "{975EA281-787C-40F4-AF4E-C79319BC3D74}",
-        "OBJECTID": 1936,
+        "GlobalID": "{F69E4396-53BD-45B1-B776-5FE17D7BFD9A}",
+        "OBJECTID": 2117,
         "Petition": "2025-106",
         "Petitioner": "Mary Martin",
         "ExistZone": "N1-B",
