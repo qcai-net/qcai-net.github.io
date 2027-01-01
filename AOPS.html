@@ -73,6 +73,10 @@ const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],KEY
 let marks=new Set();try{marks=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
 const books=$$('.book'),arts=$$('article'),topics=$$('.topic'),q=$('#q'),msg=$('#msg'),home=$('#home');
 let filtered=false,opened=[];
+// the page keeps its own place, so it works in app web views that block # links
+let cur=location.hash.slice(1);
+const go=id=>{q.value='';if(id!==cur){cur=id;try{history.pushState(null,'','#'+id)}catch(e){}}route(true)};
+document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){e.preventDefault();go(a.getAttribute('href').slice(1))}});
 const label=()=>{$('#rl').textContent='My review list ('+arts.filter(a=>marks.has(a.id)).length+')'};
 const reset=()=>{if(!filtered)return;arts.forEach(a=>a.hidden=false);topics.forEach(t=>{t.hidden=false;t.open=false});$$('.check,.intro,.explore,.end').forEach(x=>x.hidden=false);opened.forEach(t=>t.open=true);filtered=false};
 function only(test,text){if(!filtered){opened=topics.filter(t=>t.open);filtered=true}
@@ -83,15 +87,14 @@ function only(test,text){if(!filtered){opened=topics.filter(t=>t.open);filtered=
 function route(scroll){const v=q.value.toLowerCase().trim();
  if(v.length>1){arts.forEach(a=>a._t=a._t||(a.textContent+' '+a.dataset.k+' '+a.closest('.topic').querySelector('h3').textContent).toLowerCase().replace(/’/g,"'"));
   const ws=v.replace(/’/g,"'").split(/\s+/);only(a=>ws.every(w=>a._t.includes(w)),n=>n?n+(n===1?' result':' results')+' for “'+q.value.trim()+'”':'Nothing matches “'+q.value.trim()+'”. Try a shorter word.');return}
- const h=location.hash.slice(1);
+ const h=cur;
  if(h==='review'){only(a=>marks.has(a.id),n=>n?'My review list':'Your review list is empty. Tick “Review” on an entry to add it.');if(scroll)scrollTo(0,0);return}
  reset();document.body.classList.remove('filt');msg.hidden=true;const el=h&&document.getElementById(h),b=el&&el.closest('.book');
  home.hidden=!!b;books.forEach(x=>x.classList.toggle('on',x===b));
  const t=b&&el.closest('.topic');if(t)t.open=true;
  if(scroll){if(b&&el!==b)el.scrollIntoView();else scrollTo(0,0)}}
 let tm;q.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{route(false);scrollTo(0,0)},180)};q.onkeydown=e=>{if(e.key==='Enter')q.blur()};
-addEventListener('hashchange',()=>{q.value='';route(true)});
-$('#bk').onclick=()=>{if(q.value||location.hash==='#home'){q.value='';if(location.hash==='#home'||!location.hash)route(true)}};
+const sync=()=>{const h=location.hash.slice(1);if(h!==cur){cur=h;q.value='';route(true)}};addEventListener('popstate',sync);addEventListener('hashchange',sync);
 $$('.mk input').forEach(c=>{c.checked=marks.has(c.dataset.id);c.onchange=()=>{c.checked?marks.add(c.dataset.id):marks.delete(c.dataset.id);try{localStorage.setItem(KEY,JSON.stringify([...marks]))}catch(e){}label()}});
 // closing a long topic keeps its heading on screen
 topics.forEach(t=>t.querySelector('summary').addEventListener('click',()=>{if(t.open)setTimeout(()=>{if(t.getBoundingClientRect().top<56)t.scrollIntoView()},0)}));
@@ -116,6 +119,6 @@ function draw(){const[A,B,C]=P,d=2*(A[0]*(B[1]-C[1])+B[0]*(C[1]-A[1])+C[0]*(A[1]
  $('#say').textContent='Drag a corner. Largest angle: '+Math.round(big)+'°. '+(S[2]-S[0]<4?'Nearly equilateral: all four centers come together.':Math.abs(big-90)<1.5?'Right triangle: H is at the right angle and O is the midpoint of the hypotenuse.':big>90?'Obtuse: O and H are outside the triangle.':'Acute: all four centers are inside.')+' O, G and H are always on one line.'}
 draw();
 
-label();route(!!location.hash);
+label();route(!!cur);
 }
 </script></body></html>
